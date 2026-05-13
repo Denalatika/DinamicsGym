@@ -1,0 +1,10 @@
+# Project specific
+.DS_Store
+node_modules/
+
+# Antigravity / System files
+.gemini/
+brain/
+scratch/
+artifacts/
+*.log
