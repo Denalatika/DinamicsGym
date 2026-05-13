@@ -134,13 +134,12 @@ h4,
 }
 
 .header-character {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
     height: 80px;
     display: flex;
     align-items: center;
+    justify-content: center;
     z-index: 5;
+    margin: 0 20px; /* Space between logo and menu */
 }
 
 .header-character img {
